@@ -1,0 +1,84 @@
+tool
+    poatman
+        Register & Download (https://www.postman.com/)
+    pychan
+        (https://www.jetbrains.com/pycharm/)
+    vscode
+        (https://code.visualstudio.com/)
+
+ai api
+    openai
+        Register(https://openai.com/)
+            login > api > signup
+
+
+-----------------------------------------------------------
+
+=> Check version before install 
+
+python3 --version (Python 3.12.6)
+pip --version ( pip 25.0.1 from /home/administrator/.local/lib/python3.12/site-packages/pip (python 3.12) ) 
+
+
+
+
+
+=> Jinja2
+To render html code 
+
+https://jinja.palletsprojects.com/en/stable/
+
+1.install
+pip install Jinja2      (or)
+#sudo apt install python3-jinja2  
+
+or 
+
+python3 -m pip install Jinja2 
+
+
+=> Upgrade Jinja2 
+
+python3 -m pip install --upgrade pip
+
+
+
+=> Syntax 
+
+{{...}} = print variables or expressions
+{%...%}   = structures , loops , conditionals
+{#...#} = comments
+
+
+------------------------------------------------------------
+
+
+=> CRUD HTTP Request methods 
+Create -> POST 
+Read -> GET
+Update -> PUT 
+Delete -> DELETE 
+
+--------------------------------------------------------
+
+
+=>pip (pip is the Python Package Manager)
+
+=> Check python version
+python3 --version (Python 3.12.6)
+
+
+=> Check pip version
+pip3 --version                pip 24.0 from /usr/lib/python3/dist-packages/pip (python 3.12)
+python3 -m pip --version      pip 24.0 from /usr/lib/python3/dist-packages/pip (python 3.12)
+
+
+=> Upgrade pip3 
+pip3 install --upgrade pip  
+
+pip3 --version                pip 25.0.1 from /home/administrator/.local/lib/python3.12/site-packages/pip (python 3.12)
+
+pip3 list 
+
+
+--------------------------------------------------------------------------------------------------------------------------------------

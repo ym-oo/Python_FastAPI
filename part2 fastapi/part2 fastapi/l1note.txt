@@ -1,0 +1,65 @@
+=> Check version before install 
+
+python3 --version (Python 3.12.6)
+pip --version (pip 24.0)
+
+
+
+
+
+=> FastAPI (REST)
+
+https://fastapi.tiangolo.com/
+
+
+------------------------------------------------------------
+
+=> Check python version
+
+pip3 --version
+python3 -m pip --version      ( /usr/local/bin/python3: No module named pip )
+
+
+
+=> Upgrade pip3 
+pip3 install --upgrade pip 
+
+pip3 --version
+
+pip3 list 
+
+------------------------------------------------------------
+
+
+=> CRUD HTTP Request methods 
+Create -> POST 
+Read -> GET
+Update -> PUT 
+Delete -> DELETE 
+
+--------------------------------------------------------
+
+=> Install FastAPI
+pip3 list or pip list 
+
+
+create folder fastapi
+    mkdir fastapi
+    cd fastapi/
+    python3 -m venv fastapienv  // you can change anyanme of you want "fastapienv"
+    ls 
+    source fastapienv/bin/activate  // activated
+
+    pip3 list   or   pip list 
+
+    deactivate                 //  deactivated
+
+    pip install fastapi
+    pip3 list   or   pip list
+
+    pip install uvicorn
+    pip3 list   or   pip list
+
+
+    uvicorn filename:app --reload
+    https:://localhost:8000/docs   (in browser)

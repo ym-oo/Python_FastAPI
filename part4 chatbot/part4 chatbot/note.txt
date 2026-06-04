@@ -1,0 +1,85 @@
+=> Install Others
+
+https://www.uvicorn.org
+pip install fastapi uvicorn
+
+https://pypi.org/project/python-multipart/
+pip install python-multipart
+
+https://jinja2.palletsprojects.com/en/stable
+https://pypi.org/project/aiofiles/
+pip install aiofiles jinja2
+
+
+pip3 list or pip list
+
+
+mkdir part3chatbot
+cd part3chatbot/
+python3 -m venv fastapienv
+ls 
+source fastapienv/bin/activate
+pip3 list
+
+
+--------------------------------
+
+
+=> ENV 
+
+1.create file 
+.env 
+
+2. Install python-dotenv
+https://pypi.org/project/python-dotenv/
+pip install python-dotenv
+
+
+3. Import
+import os 
+from dotenv import load_dotenv
+
+--------------------------------
+
+=> Websocket 
+1. Install websockets
+https://fastapi.tiangolo.com/advanced/websockets/
+pip install websockets
+
+2. Import 
+from fastapi import FastAPI, WebSocket
+
+--------------------------------
+
+=> Deploy on Render.com 
+
+--------------------------------
+
+
+http://localhost:8000/docs 
+
+uvicorn main:app --reload
+
+
+-----------------------------------------------
+
+=> Openai 
+
+https://platform.openai.com/
+click "Playground" menu  > playground
+
+
+System = Context Setter 
+Assistant = Responder
+User = Questioner
+
+-----------------------------------------------
+
+
+
+
+
+API KEY 
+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
+
+// 5WS

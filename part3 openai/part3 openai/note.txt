@@ -1,0 +1,119 @@
+=> ChatGPT 
+1 ChatGPT is a webapplication , will generate a response 
+    Articles 
+    Social Media 
+    Code and more...
+2. ChatGPT is a product from OpenAI , OpenAI company that owns ChatGPT (launched in 2022)
+
+
+
+=> OpenAI API's ( Application Programming Interface )
+to be able to create our own Chatbots that are separated from ChatGPT
+
+
+
+=> OpenAI Modules
+GPT-3.5 , GPT-4 = text
+DALL.E          = image 
+Whisper         = audio to text 
+
+
+=> Cost 
+OpenAI API's cost is based on that model and tokens
+
+
+=> Tokens 
+1 token ~ 4 chatacters (3/4 a word)
+100 token ~ about 60 words ( 100 token x 4 chars = 400 chars )
+
+
+=> Tokenizer 
+https://platform.openai.com/tokenizer
+
+
+----------------------------------------------------------
+
+
+
+https://openai.com/
+
+Login > API Platform
+
+=> Install OpenAi
+pip install openai 
+
+
+=> Get Python Codes
+
+https://platform.openai.com/docs/overview?lang=python
+
+Docs > overview > OpenAI developer platform 
+
+
+
+from openai import OpenAI 
+client = OpenAI()
+completion = client.chat.completions.create(
+  model="gpt-4o",
+  store=True,
+  messages=[
+    {"role":"user","content":"write a haiku about ai"}
+  ]
+)
+
+
+
+=> Install Others
+
+https://www.uvicorn.org
+pip install fastapi uvicorn
+
+https://pypi.org/project/python-multipart/
+pip install python-multipart
+
+https://jinja2.palletsprojects.com/en/stable
+https://pypi.org/project/aiofiles/
+pip install aiofiles jinja2
+
+
+pip3 list or pip list
+
+
+mkdir part3chatbot
+cd part3chatbot/
+python3 -m venv fastapienv
+ls 
+source fastapienv/bin/activate
+pip3 list
+
+
+--------------------------------
+
+
+http://localhost:8000/docs 
+
+uvicorn main:app --reload
+
+
+-----------------------------------------------
+
+=> Openai 
+
+https://platform.openai.com/
+click "Playground" menu  > playground
+
+
+System = Context Setter 
+Assistant = Responder
+User = Questioner
+
+-----------------------------------------------
+
+
+
+
+
+API KEY 
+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
+
+// 18IN
