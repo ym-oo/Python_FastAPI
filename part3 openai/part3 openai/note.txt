@@ -110,10 +110,3 @@ User = Questioner
 -----------------------------------------------
 
 
-
-
-
-API KEY 
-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
-
-// 18IN
